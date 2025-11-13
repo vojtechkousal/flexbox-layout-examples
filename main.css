@@ -1,0 +1,222 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+header{
+    position: fixed;
+    min-width: 100vw;
+    z-index: 10;
+}
+
+#main-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 32px;
+    min-height: 80px;
+    background-color: beige;
+    gap: 20px;
+}
+
+nav img {
+    max-height: 48px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    
+}
+
+nav ul li:last-child {
+    
+}
+
+nav ul li a.current {
+    font-weight: bold;
+}
+    
+nav ul li a:link,
+nav ul li a:visited {
+    color: brown
+}
+nav ul li a:hover {
+    color:blueviolet
+}
+
+nav ul li a:active {
+    color: lightgreen
+}
+
+main {
+    padding-top: 150px;
+    min-height: 80vh;
+}
+
+article {
+    display: inline-block;
+    width: 70%;
+    vertical-align: top;
+    padding: 10px;
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+#article-text-1 {
+    clear: none;
+}
+
+#article-image-1 {
+    float: left;
+}
+
+#article-image-2 {
+    float: right;
+}
+
+#article-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers everything horizontally */
+  gap: 16px; /* space between the images and the text */
+}
+
+.image-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; /* centers the image group */
+  gap: 16px; /* space between the two images */
+}
+
+.article-image-3 {
+  max-width: 25%;
+  height: auto;
+  border-radius: 8px; /* optional */
+}
+
+.article-text-3 {
+  max-width: 600px; /* keeps text nicely contained */
+  text-align: center; /* optional */
+}
+
+aside {
+    display: inline-block;
+    width: 20%;
+    vertical-align: top;
+    padding: 10px;
+    box-sizing: border-box;
+    border-left: 2px solid #ccc;
+}
+
+.aside-list  {
+    display: block;
+    text-align: left;
+}
+
+h1,h2 {
+    margin: 10px;
+    color: brown;
+}
+
+img {
+    max-height: 200px;
+    margin: 10px;
+}
+
+
+p {
+    margin: 10px;
+}
+
+.back-to-top {
+  position: fixed;        /* Stays in the same place even when scrolling */
+  bottom: 20px;           /* Distance from the bottom */
+  right: 20px;            /* Distance from the right */
+  background-color: beige; /* Button color */
+  color: brown;           /* Text color */
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: 2px solid brown;
+  text-decoration: none;
+  font-size: 20px;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+/**Services dropdown menu**/
+#services-li {
+    position: relative;
+}
+
+#services-li:hover #services-menu {
+    opacity: 0.7;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.service-title {
+    background-color: beige;
+    min-width: 150px;
+    position: sticky;
+    top: 136px;
+    padding: 10px;
+    margin: 0;
+    border-bottom: 1px solid brown;
+    z-index: 1;
+}
+
+#services-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 110%;
+    left: 0px;
+    z-index: 1;
+    margin-bottom: 0px;
+    padding: 4px 16px;
+    background-color: rgb(255, 221, 0);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-2vh);
+    transition: opacity 0.3s, transform 0.15s;
+}
+
+#services-menu a {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.service {
+    position: relative;
+    z-index: -1;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: beige;
+    padding-top: 20px;
+}
+
+#footer-nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#footer-nav-items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
