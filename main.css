@@ -86,26 +86,24 @@ article {
 #article-3 {
   display: flex;
   flex-direction: column;
-  align-items: center; /* centers everything horizontally */
-  gap: 16px; /* space between the images and the text */
+  align-items: center;
+  gap: 20px;
 }
 
 .image-row {
-  display: flex;
-  flex-direction: row;
-  justify-content: center; /* centers the image group */
-  gap: 16px; /* space between the two images */
+  display: flex; /* puts the two image divs next to each other */
+  justify-content: space-evenly;
+  gap: 16px;
+}
+
+.article-image-3 img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .article-image-3 {
-  max-width: 25%;
-  height: auto;
-  border-radius: 8px; /* optional */
-}
-
-.article-text-3 {
-  max-width: 600px; /* keeps text nicely contained */
-  text-align: center; /* optional */
+  max-width: 25%; /* adjust size as needed */
 }
 
 aside {
@@ -201,21 +199,45 @@ p {
     z-index: -1;
 }
 
+#gallery {
+    display: flex;
+}
+
+#gallery-side {
+    flex-direction: column;
+}
+
+#gallery-text{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#gallery-text img {
+    width: 250px;
+    height: 250px;
+}
+
 footer {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     background-color: beige;
-    padding-top: 20px;
+    padding: 20px 0;
 }
 
 #footer-nav {
     display: flex;
     justify-content: center;
-    gap: 20px;
 }
 
 #footer-nav-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
     display: flex;
     justify-content: center;
     gap: 20px;
